@@ -1,0 +1,65 @@
+{
+  "id_counter": 7,
+  "tickets": [
+    {
+      "ticket_id": "TKT-001",
+      "title": "URGENT: Cannot login - customer upset",
+      "description": "Customer forgot password and security questions not working",
+      "category": "account_issue",
+      "priority": "high",
+      "status": "open",
+      "follow_up_date": null,
+      "created_at": "2026-01-11T01:14:12.050425"
+    },
+    {
+      "ticket_id": "TKT-003",
+      "title": "Debit card declined",
+      "description": "Card declined at grocery store even though I have funds",
+      "category": "card_issue",
+      "priority": "high",
+      "status": "open",
+      "follow_up_date": "2026-01-14",
+      "created_at": "2026-01-11T01:14:37.964960"
+    },
+    {
+      "ticket_id": "TKT-004",
+      "title": "Update phone number",
+      "description": "Customer moved and needs to change contact number on file",
+      "category": "service_request",
+      "priority": "low",
+      "status": "resolved",
+      "follow_up_date": null,
+      "created_at": "2026-01-11T01:15:05.761670"
+    },
+    {
+      "ticket_id": "TKT-005",
+      "title": "canot login my account",
+      "description": "account not login",
+      "category": "account_issue",
+      "priority": "high",
+      "status": "open",
+      "follow_up_date": null,
+      "created_at": "2026-01-11T01:26:59.660123"
+    },
+    {
+      "ticket_id": "TKT-006",
+      "title": "money stolen from account",
+      "description": "stolen",
+      "category": "fraud_dispute",
+      "priority": "high",
+      "status": "open",
+      "follow_up_date": null,
+      "created_at": "2026-01-11T01:27:44.486692"
+    },
+    {
+      "ticket_id": "TKT-007",
+      "title": "card declined at store",
+      "description": "card declined",
+      "category": "card_issue",
+      "priority": "high",
+      "status": "open",
+      "follow_up_date": null,
+      "created_at": "2026-01-11T01:28:18.321011"
+    }
+  ]
+}
